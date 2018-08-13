@@ -1,6 +1,8 @@
 Welcome to the LIBDb wiki!
 
 * [[Установка]]
+* [[Настройка генерации sitemap]]
+* [[Настройка бэкапа]]
 
 
 ## One-time quests
